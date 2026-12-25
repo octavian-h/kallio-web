@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head><meta charset="UTF-8"><title>Kallio</title></head>
+<body>
+  <p>Pagina nu a fost găsită.</p>
+  <script>
+    if (/^\/events(?:\/[^/]+)?\/?$/.test(location.pathname)) {
+      const route = location.pathname + location.search + location.hash;
+      location.replace('/?_kallio_route=' + encodeURIComponent(route));
+    }
+  </script>
+</body>
+</html>

@@ -15,6 +15,12 @@
 </head>
 <body>
   <noscript>Activează JavaScript pentru a vedea evenimentele în Kallio.</noscript>
+  <script>
+    const route = new URLSearchParams(location.search).get('_kallio_route');
+    if (route && /^\/events(?:\/[^/?#]+)?\/?(?:\?[^#]*)?(?:#.*)?$/.test(route)) {
+      history.replaceState(null, '', route);
+    }
+  </script>
   <script src="flutter_bootstrap.js" async></script>
 </body>
 </html>

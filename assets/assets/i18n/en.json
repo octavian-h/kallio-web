@@ -15,6 +15,7 @@
   "filter.categories": "Categories",
   "filter.noCategory": "Select at least one category.",
   "home.empty": "There are no events for the selected filters.",
+  "event.notFound": "The event could not be found.",
   "home.loading": "Loading events...",
   "home.error": "The events could not be loaded.",
   "home.syncing": "Updating events",

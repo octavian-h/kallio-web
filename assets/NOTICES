@@ -1885,6 +1885,7 @@ OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 --------------------------------------------------------------------------------
 cupertino_ui
+go_router
 listen
 material_ui
 path_provider_linux

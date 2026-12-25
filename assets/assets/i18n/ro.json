@@ -15,6 +15,7 @@
   "filter.categories": "Categorii",
   "filter.noCategory": "Selectează cel puțin o categorie.",
   "home.empty": "Nu există evenimente pentru filtrele selectate.",
+  "event.notFound": "Evenimentul nu a fost găsit.",
   "home.loading": "Se încarcă evenimentele...",
   "home.error": "Nu s-au putut încărca evenimentele.",
   "home.syncing": "Se actualizează evenimentele",
