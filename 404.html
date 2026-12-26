@@ -4,9 +4,11 @@
 <body>
   <p>Pagina nu a fost găsită.</p>
   <script>
-    if (/^\/events(?:\/[^/]+)?\/?$/.test(location.pathname)) {
+    if (/^\/[a-z0-9]+(?:-[a-z0-9]+)*(?:\/[^/]+)?\/?$/.test(location.pathname)) {
       const route = location.pathname + location.search + location.hash;
       location.replace('/?_kallio_route=' + encodeURIComponent(route));
+    } else {
+      setTimeout(() => location.replace('/'), 5000);
     }
   </script>
 </body>

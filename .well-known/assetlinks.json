@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "ro.hasna.kallio",
+      "sha256_cert_fingerprints": [
+        "D5:DA:D7:74:58:E1:3D:A7:17:6A:AD:39:B6:B7:FF:EA:9E:5C:0F:3C:AE:5B:DE:95:9C:4A:24:1F:8C:73:62:70"
+      ]
+    }
+  }
+]

@@ -8,7 +8,15 @@
   <meta name="theme-color" content="#008080">
   <meta name="mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-title" content="Kallio">
-  <link rel="canonical" href="https://kallio.hasna.ro/">
+  <link rel="canonical" href="https://kallio.hasna.ro/cluj/">
+  <meta property="og:site_name" content="Kallio">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ro_RO">
+  <meta property="og:url" content="https://kallio.hasna.ro/cluj/">
+  <meta property="og:title" content="Kallio — Evenimente în Cluj-Napoca">
+  <meta property="og:description" content="Concerte, teatru, operă, film și festivaluri.">
+  <meta property="og:image" content="https://kallio.hasna.ro/icons/Icon-512.png">
+  <meta name="twitter:card" content="summary">
   <link rel="icon" type="image/png" href="favicon.png">
   <link rel="manifest" href="manifest.json">
   <title>Kallio — Evenimente în Cluj-Napoca</title>
@@ -17,7 +25,7 @@
   <noscript>Activează JavaScript pentru a vedea evenimentele în Kallio.</noscript>
   <script>
     const route = new URLSearchParams(location.search).get('_kallio_route');
-    if (route && /^\/events(?:\/[^/?#]+)?\/?(?:\?[^#]*)?(?:#.*)?$/.test(route)) {
+    if (route && /^\/[a-z0-9]+(?:-[a-z0-9]+)*(?:\/[^/?#]+)?\/?(?:\?[^#]*)?(?:#.*)?$/.test(route)) {
       history.replaceState(null, '', route);
     }
   </script>
